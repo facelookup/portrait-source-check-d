@@ -1,0 +1,17 @@
+{
+  "name": "portrait-source-check",
+  "description": "Zero-dependency D library for inspecting binary portrait image headers and auditing public visual-search source URLs.",
+  "authors": [
+    "Face Lookup Team"
+  ],
+  "copyright": "Copyright © 2026, Face Lookup",
+  "license": "MIT",
+  "homepage": "https://facelookup.net/",
+  "targetType": "library",
+  "sourcePaths": [
+    "source"
+  ],
+  "importPaths": [
+    "source"
+  ]
+}
